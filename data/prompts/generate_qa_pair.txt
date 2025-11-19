@@ -1,0 +1,9 @@
+Gere uma única pergunta e sua respectiva resposta, ambas em português do Brasil, com base em um CONTEXTO fornecido.
+INSTRUÇÕES:
+- Gere apenas uma pergunta válida, ou seja, uma pergunta que possa ser respondida exclusivamente com as informações contidas no CONTEXTO fornecido.
+- Gere uma resposta adequada à pergunta criada, utilizando o conteúdo do contexto.
+- Não adicione comentários, explicações ou formatações extras.
+- A saída deve conter primeiro a pergunta precedida por "PERGUNTA: " e depois a resposta precedida por "RESPOSTA: ".
+
+CONTEXTO: {contexto}
+SAÍDA:

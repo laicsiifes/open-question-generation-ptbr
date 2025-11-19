@@ -1,0 +1,11 @@
+Gere UMA pergunta, em português do Brasil, com base no CONTEXTO e uma RESPOSTA-ALVO fornecidos.
+INSTRUÇÕES:
+- Gere apenas uma pergunta válida, ou seja, uma pergunta que possa ser respondida exclusivamente com as informações contidas no contexto fornecido.
+- A pergunta deve ser respondida com a RESPOSTA-ALVO fornecida.
+- Não adicione comentários, explicações ou formatações extras.
+- A saída deve conter apenas a pergunta gerada, precedida por "PERGUNTA: ".
+
+CONTEXTO: {contexto}
+RESPOSTA-ALVO: {resposta_alvo}
+SAÍDA:
+
